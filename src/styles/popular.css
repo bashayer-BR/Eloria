@@ -1,0 +1,28 @@
+.popular h1{
+    color: var(--text-first-color);
+}
+.popular .popular-item{
+    /* background-color: red; */
+    height: 250px;
+}
+.popular .popular-item .item{
+    display: inline-block;
+    height: 220px;
+}
+
+/* الخلفية العامة للـ scrollbar */
+.swiper-scrollbar {
+  background-color: rgb(var(--background-first-rgp));  /* لون الشريط الفارغ */
+  height: 1px !important;  
+}
+
+/* الجزء المتحرك */
+.swiper-scrollbar-drag {
+  background-color: var(--text-first-color); /* لون الخط المتحرك */
+ /* border-radius: 1px; */
+  height: 1px;
+}
+.popular .btn-all{
+     background: var(--text-first-color);
+    color:#fff
+}

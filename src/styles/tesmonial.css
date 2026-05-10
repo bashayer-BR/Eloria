@@ -1,0 +1,23 @@
+.mySwiper {
+  width: 70%;
+    padding-bottom: 20px; /* المسافة تحت المحتوى */
+}
+.testmon {
+  position: relative;
+}
+
+.see-all-link {
+  right: 7%;                  /* على الطرف الأيمن */
+  bottom: 0;                 /* فوق scrollbar مباشرة */
+  z-index: 10;
+  color: var(--text-first-color);
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.see-all-link:hover {
+  background-color: rgb(var( --background-first-rgp));
+}

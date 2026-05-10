@@ -1,0 +1,18 @@
+.special .col-md-6{
+    /* background-color: red; */
+}
+
+.special .special-item{
+    /* background-color: aqua; */
+    /* max-height: 100px; */
+
+}
+.special .right-side{
+    /* background-color: aquamarine; */
+    max-height: 500px;
+    overflow-y: scroll;
+}
+
+.special .special-items .special-items-img img{
+
+}

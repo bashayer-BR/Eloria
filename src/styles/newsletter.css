@@ -1,0 +1,17 @@
+.news{
+    /* position: relative; */
+    color: var(--text-first-color);
+}
+.news img{
+    width: 50%;
+}
+.news .news-info{
+    width: 50%;
+
+    background: rgb(var( --background-first-rgp));
+}
+.news .news-info input{
+    background:rgba(var( --background-first-rgp),1) ;
+    outline: 0px;
+    border: 1px solid var(--text-second-color);
+}

@@ -1,0 +1,7 @@
+.btn-all{
+     background: var(--text-first-color) !important;
+    color:#fff !important
+}
+.btn-all:hover{
+    color: var(--text-first-color) !important;
+}

@@ -1,0 +1,70 @@
+.hero {
+    /* background: url('/public/images/fashion_back.avif'); */
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero .my-backInLeft{
+     --animate-duration: 2s;
+}
+.hero .content {
+  color: var(--text-first-color);
+  padding: 2rem;
+  text-align: center;
+  animation-duration: 2s,
+}
+
+.hero .content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  color: var(--text-first-color);
+  text-shadow: 
+    2px 2px 5px rgba(0,0,0,0.3),
+    4px 4px 10px rgba(var(--background-first-rgb),0.9),
+    0 0 15px rgba(var(--background-first-rgb),0.7);
+   
+      
+}
+
+.hero .content p {
+  font-size: 1.5rem;
+  color: var(--text-second-color) !important;
+  /* ظل ناعم للفقرة */
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2),
+               0 0 8px rgba(var(--background-first-rgb),0.2);
+}
+/* image */
+.hero .con-img img {
+    outline: 2px solid var(--text-second-color);
+   box-shadow:  0 40px 90px rgba(var(--background-first-rgp),1);
+   box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 768px) {
+  .hero .content {
+    background: url('/public/images/fashion_back.avif') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    height: 50vh !important;
+    z-index: 1;
+   
+  }
+  .hero .content::before{
+     position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    content: "";
+     background:  rgba(var(--background-first-rgp),0.7);
+     height: 100%;
+      z-index: 0;
+  }
+     .hero .content h1 ,
+    .hero .content p {
+        z-index: 2;
+        color: var(--text-first-color) !important;
+    }
+}

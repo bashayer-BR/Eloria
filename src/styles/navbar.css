@@ -1,0 +1,63 @@
+/* Navbar - تنسيق يتناسق مع الخلفية */
+.navbar {
+  background-color: rgba(var(--background-first-rgp),0.8); /* سكري فاتح شفاف */
+  backdrop-filter: blur(10px); /* يضيف نعومة واندماج مع الصورة */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  font-family: 'Arial', sans-serif;
+   z-index: 10;  
+}
+
+.navbar-brand {
+  color: var(--text-first-color) !important; /* بني داكن */
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+.lang{
+   color: var(--text-first-color) !important; /* بني داكن */
+   text-decoration: none;
+   font-size: small;
+}
+.navbar-nav {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navbar-nav li a {
+  color: var(--text-first-color); /* بني داكن */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.navbar-nav li i{
+  color: var(--text-first-color); /* بني داكن */
+
+}
+
+.navbar-nav li a:hover {
+  color: var(--text-second-color); /* بني فاتح ذهبي عند hover */
+}
+
+.navbar-nav .active{
+    color: var(--text-second-color) !important;
+}
+
+/* أيقونات */
+.nav-buttons {
+  color: var(--text-first-color);
+  font-size: 1.3rem;
+  transition: color 0.3s;
+}
+
+.nav-buttons:hover {
+  color: var(--text-second-color);
+}
+.navbar .user-option{
+  background-color: rgba(var(--background-first-rgp), .54);
+  z-index: 20;
+}

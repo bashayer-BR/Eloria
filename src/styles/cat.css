@@ -1,0 +1,40 @@
+.cat .sidebar .search-box input{
+    background: rgb(var(--background-first-rgp));
+    outline: 0;
+    border: 0;
+    
+}
+.cat .sidebar .search-box input::placeholder,
+.cat .sidebar .search-box i{
+    color: var(--text-second-color);
+}
+.cat h2{
+    color: var(--text-first-color);
+}
+.cat .sidebar .category-list{
+     max-height: 600px; /* أو أي ارتفاع يناسبك */
+  overflow-y: scroll; 
+  color: var(--text-first-color);
+
+}
+.cat .sidebar .category-list::-webkit-scrollbar{
+    width: 1px;
+   
+}
+.cat .sidebar .category-list::-webkit-scrollbar-track{
+   background: rgb(var(--background-first-rgp)); /* خلفية المسار */
+  border-radius: 10px;
+}
+.cat .sidebar .category-list::-webkit-scrollbar-thumb {
+    background-color: var(--text-first-color);
+}
+.cat .sidebar .btn-all{
+    background: var(--text-first-color);
+    color:#fff
+}
+.cat .items .fixed-size{
+    width: 100%;       /* العرض يملأ العمود */
+    height: 250px;     /* ارتفاع ثابت لكل الصور */
+    object-fit: cover; /* يقص الصورة ليملأ المساحة بدون تشويه */
+    border-radius: 8px; 
+}
